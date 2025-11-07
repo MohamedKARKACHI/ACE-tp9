@@ -1,0 +1,12 @@
+# robots.txt for Account Management System
+# https://www.robotstxt.org/robotstxt.html
+
+User-agent: *
+Allow: /
+
+# Disallow admin and API endpoints
+Disallow: /api/
+Disallow: /admin/
+
+# Sitemap location (if available)
+# Sitemap: https://yoursite.com/sitemap.xml
